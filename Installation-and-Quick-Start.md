@@ -38,13 +38,13 @@ The code it prints should match the line for that file in `SHA256SUMS.txt`.
 
 The first time you open peepDPI, a short wizard helps you get connected:
 
-1. **System check:** makes sure peepDPI has administrator permission, that its files are all there, and that no antivirus is getting in the way.
-2. **Find a working profile:** optionally tests the profiles against the sites you choose and picks the fastest one that works.
-3. **Preferences:** optionally start peepDPI with Windows, restart it automatically if it stops, and turn on encrypted DNS (Windows 11).
+1. **Permissions & theme:** checks that peepDPI has administrator permission and lets you pick a light, dark or system theme.
+2. **Choose a profile:** pick one yourself, or click **Find Best Profile** to test them and let the app choose.
+3. **Final preferences:** optionally start peepDPI with Windows, connect automatically when it opens, and turn on encrypted DNS (Windows 11). Then click **Finish & Connect**.
 
 You can open the wizard again any time from **Settings → General & Backup**.
 
-After that, just click **Connect** on the Dashboard.
+After that, you can connect any time with **Connect** on the Dashboard.
 
 ---
 
