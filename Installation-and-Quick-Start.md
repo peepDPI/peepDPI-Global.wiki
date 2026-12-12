@@ -27,7 +27,7 @@ Your settings are saved in `%APPDATA%\peepDPI` in both cases.
 Each release includes a `SHA256SUMS.txt` file. Open PowerShell in your Downloads folder and run:
 
 ```powershell
-Get-FileHash .\peepDPI-Global_1.1.0_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\peepDPI-Global_1.1.1_x64-setup.exe -Algorithm SHA256
 ```
 
 The code it prints should match the line for that file in `SHA256SUMS.txt`.

@@ -17,7 +17,7 @@ You can also save your list to a `.txt` file, load one from a file, or keep it i
 
 *DNS* is how your computer finds a website's address. Your provider's DNS can be slow, or used to block sites. peepDPI can find a faster one for you:
 
-1. Open **Adapter DNS** and click **Run DNS Benchmark**.
+1. Open **Adapter DNS**, go to the **DNS Benchmark** tab and click **Run DNS Benchmark**.
 2. peepDPI measures Cloudflare, Google, AdGuard, Quad9 and Yandex and lists them fastest first.
 3. Next to each one, choose how to use it:
    - **Apply DoH**: use it as encrypted DNS in Windows 11 (recommended)
