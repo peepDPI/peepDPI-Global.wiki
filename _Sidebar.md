@@ -12,4 +12,4 @@
 ### Links
 - [Download the latest version](https://github.com/peepDPI/peepDPI-Global/releases/latest)
 - [Turkey Edition](https://github.com/peepDPI/peepDPI-Turkey)
-- [peepdpi.com](https://peepdpi.com)
+- [peepdpi.com/en](https://peepdpi.com/en)

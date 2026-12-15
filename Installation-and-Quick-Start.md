@@ -20,7 +20,7 @@ Go to the **[latest release](https://github.com/peepDPI/peepDPI-Global/releases/
 
 Your settings are saved in `%APPDATA%\peepDPI` in both cases.
 
-> Only download peepDPI from the official GitHub page or [peepdpi.com](https://peepdpi.com).
+> Only download peepDPI from the official GitHub page or [peepdpi.com/en](https://peepdpi.com/en).
 
 ### Optional: check that your download is genuine
 

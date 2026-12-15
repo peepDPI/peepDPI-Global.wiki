@@ -22,4 +22,4 @@
 
 - **Download:** [latest release](https://github.com/peepDPI/peepDPI-Global/releases/latest)
 - **Report a problem:** open **Report Bug** inside the app
-- **Website:** [peepdpi.com](https://peepdpi.com)
+- **Website:** [peepdpi.com/en](https://peepdpi.com/en)
